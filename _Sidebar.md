@@ -1,5 +1,5 @@
 **English**
-- [[About|About [EN]]]
+- [[About|About (EN)]]
 - [[Post-installation Instructions|About]]
 - [[Amiga Emulation|About]]
 - [[GameMaker Pi|About]]
