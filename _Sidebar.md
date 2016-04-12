@@ -1,5 +1,5 @@
 **English**
-- [[About|Home-(EN)]]
+- [[About|About]]
 
 **Castellano**
 - [[Home|Home-(EN)]]
