@@ -1,8 +1,8 @@
 **English**
-- [[About|About (EN)]]
+- [[Home|Home]]
 - [[Post installation Setup|Post installation Setup (EN)]]
 - [[Amiga Emulation|Amiga Emulation (EN)]]
 - [[GameMaker Pi|GameMaker Pi (EN)]]
 
 **Castellano**
-- [[Home|Home-(EN)]]
+- [[Inicio|Home]]
